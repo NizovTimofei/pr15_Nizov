@@ -1,0 +1,18 @@
+apple: 1, 2, 3, 5, 8
+banana: 10, 15, 20
+computer: 25, 30, 35, 40
+database: 1, 5, 10, 15, 20, 25
+python: 50, 55, 60
+java: 65, 70, 75, 80, 85
+algorithm: 100, 101, 102
+programming: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+test: 200
+development: 150, 151, 152, 153
+zebra: 999
+algorithm: 103, 104
+apple: 10, 12, 15
+fullpages: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15
+duplicates: 1, 1, 2, 2, 3, 3
+mixedvalid: 5, abc, 10, def, 15
+caseSensitive: 100
+CASESENSITIVE: 200
